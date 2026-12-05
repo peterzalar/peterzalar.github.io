@@ -1,11 +1,11 @@
 # Peter Zalar
 
-> Peter Zalar, Ph.D., is a Senior OLED Device Engineer at Apple (Cupertino, California) with 17 years of experience in organic and printed electronics. He has 41 publications, 14 patent families, an h-index of 25 and 5,582+ citations (Google Scholar). Research areas: organic electronics, OLEDs, printed and flexible sensors, wearable devices, thin-film devices.
+> Peter Zalar, Ph.D., is a Senior OLED Device Engineer at Apple (Cupertino, California) with 17 years of experience in organic and printed electronics. He has 41 publications, 14 patent families, an h-index of 25 and 5,603+ citations (Google Scholar). Research areas: organic electronics, OLEDs, printed and flexible sensors, wearable devices, thin-film devices, and tactile and strain sensors for soft robotics. He is especially interested in physical AI, where large-area sensors give machines a sense of touch.
 
 ## Background
 - Ph.D. research on organic semiconductors at UC Santa Barbara
 - University of Tokyo: ultraflexible organic optoelectronics for biomedical applications (JST ERATO)
-- Holst Centre / TNO (Netherlands), seven years: managed large-area printed sensor research programs
+- Holst Centre / TNO (Netherlands), seven years: managed large-area printed sensor research programs, including sensor skins and tactile and strain sensor arrays for soft robots
 - Apple: OLED device engineering
 - Languages: English (native), Japanese (JLPT N2), Dutch, Croatian, Italian, Spanish
 
