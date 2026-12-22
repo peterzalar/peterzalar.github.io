@@ -71,14 +71,14 @@ STATED = {
         LLMS: [("Optional section", rf"{NUM} with DOIs")],
     },
     "patent families": {
-        EN: in_meta(rf"\b{NUM} patents")
+        EN: in_meta(rf"\b{NUM} patent(?:s| families)")
         + [
-            ("Impact section", metric("Patents")),
+            ("Impact section", metric("Patent(?:s| Families)")),
             ("patents intro", rf"portfolio of {NUM} patent families"),
         ],
-        JA: in_meta(rf"特許{NUM}件")
+        JA: in_meta(rf"特許(?:ファミリー)?{NUM}件")
         + [
-            ("Impact section", metric("特許")),
+            ("Impact section", metric("特許(?:ファミリー)?")),
             ("patents intro", rf"{NUM}件の特許ファミリー"),
         ],
         LLMS: [("summary", rf"\b{NUM} patent families")],
