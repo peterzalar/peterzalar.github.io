@@ -10,8 +10,8 @@
 - Languages: English (native), Japanese (JLPT N2), Dutch, Croatian, Italian, Spanish
 
 ## Main pages
-- [Home (English)](https://www.peterzalar.com/): experience, publications with DOI links, patents, talks and media, education
-- [Home (Japanese)](https://www.peterzalar.com/index.ja.html): the same content in Japanese
+- [Home (English)](https://peterzalar.com/): experience, publications with DOI links, patents, talks and media, education
+- [Home (Japanese)](https://peterzalar.com/index.ja.html): the same content in Japanese
 
 ## Profiles and records
 - [Google Scholar](https://scholar.google.com/citations?user=Sfoouv0AAAAJ&hl=en): publication list and citation metrics
